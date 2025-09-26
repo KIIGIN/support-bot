@@ -30,4 +30,3 @@ Thumbs.db
 
 # Environment files (use .env.example)
 .env
-.env.*
